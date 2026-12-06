@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this model, please cite it as below."
+title: "Hybrid PV/Wind/Fuel-Cell/Battery/Grid System: Open-Source PyPSA and pandapower Model"
+type: software
+authors:
+  - family-names: Flah
+    given-names: Aymen
+    affiliation: "National School of Engineers of Gabès (ENIG), University of Gabès, Tunisia; CEET, VŠB – Technical University of Ostrava, Czech Republic"
+version: 0.1.0
+date-released: 2026-12-05
+license: MIT
+keywords:
+  - hybrid renewable energy system
+  - PyPSA
+  - pandapower
+  - fuel cell
+  - battery storage
+  - microgrid

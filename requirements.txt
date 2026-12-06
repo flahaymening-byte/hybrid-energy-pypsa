@@ -1,0 +1,5 @@
+pypsa>=0.34,<1.0
+pandapower>=3.0
+pandas>=2.2,<3.0
+highspy
+matplotlib
